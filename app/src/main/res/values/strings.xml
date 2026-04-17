@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">PR4NasidaRyhovsky</string>
+
+    <string name="btn_call">Позвонить</string>
+    <string name="btn_email">Написать email</string>
+    <string name="btn_map">Показать офис на карте</string>
+    <string name="btn_share">Поделиться контактом</string>
+
+    <string name="contact_phone">+79818121488</string>
+    <string name="contact_email">contact@example.com</string>
+    <string name="email_subject">Обращение</string>
+    <string name="map_label">Наш офис</string>
+    <string name="share_text">Контакт: +7 (981) 812-14-88, IPRyhovchik@example.com</string>
+
+    <string name="error_no_app">Нет подходящего приложения</string>
+</resources>
